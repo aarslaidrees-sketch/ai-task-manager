@@ -1,16 +1,67 @@
-# React + Vite
+# AI Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive task management application built with React and Vite as part of the Week 3 Frontend AI Engineering assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new tasks
+- Edit existing tasks
+- Mark tasks as completed
+- Delete tasks
+- Filter tasks by All, Active, and Completed
+- Search tasks
+- Persist tasks using browser localStorage
+- Responsive design for desktop and mobile
+- Keyboard focus accessibility improvements
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
+- Browser localStorage
+- Git and GitHub
 
-## Expanding the ESLint configuration
+## Running the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+    git clone https://github.com/aarslaidrees-sketch/ai-task-manager.git
+
+Navigate into the project:
+
+    cd ai-task-manager
+
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+## AI-Assisted Development
+
+AI was used as a development assistant throughout the implementation process. It helped with project planning, React implementation, styling, feature development, debugging guidance, and code improvements.
+
+The generated code was reviewed and tested manually before being kept in the project.
+
+## Manual Improvements
+
+Examples of manual review and improvements include:
+
+- Adding explicit button types to prevent unintended form submission.
+- Improving keyboard focus visibility for accessibility.
+- Adjusting the responsive layout for smaller screens.
+- Reviewing the edit-task implementation and identifying the browser prompt as an area for future UX improvement.
+- Testing task persistence after browser refreshes.
+- Testing search and filtering together.
+
+## Build Verification
+
+The application was tested using:
+
+    npm run build
+
+The production build completed successfully.
